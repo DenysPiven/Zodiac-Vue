@@ -68,6 +68,8 @@
         <div class="description-text">{{ item.text }}</div>
       </div>
     </div>
+
+    <a class="more-projects" href="https://denyspiven.github.io/Side-Projects/">Інші проєкти</a>
   </div>
 </template>
 
@@ -355,6 +357,14 @@ button:active {
   color: #ddd;
   flex-grow: 1;
   text-align: justify;
+}
+
+.more-projects {
+  display: inline-block;
+  margin-top: 16px;
+  padding: 12px;
+  color: #bbb;
+  text-decoration: underline;
 }
 
 .title {
